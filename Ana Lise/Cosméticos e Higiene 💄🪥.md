@@ -1,1 +1,0 @@
-(Tudo de cabelo, pele, unha, maquiagem e perfume mora aqui) 🪒
